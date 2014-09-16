@@ -18,6 +18,7 @@
 | YouTube | 45 terabytes de videos |
 | Amazon | 42 terabytes de datos |
 | CIA (Central Intelligence Agency) | Estadísticas y datos detallados de más de 250 países |
+| Biblioteca congreso USA | 5 millones de documentos digitaleS |
 
 
  
