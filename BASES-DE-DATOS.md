@@ -14,6 +14,32 @@
 * Modelar problemas reales y administrar datos dinámicamente. 
 * Base de datos orientada a objetos es una base de datos que incorpora todos los conceptos importantes del paradigma de objeto.
 
+#### 1.2.4 Evolución y tipos de base de datos.
+
+**Evolución**
+
+Las bases de datos han mejorado cambiando la forma de representar y extraer información.
+
+**Evolución de las bases de datos desde comienzo hasta la actualidad **
+
+| Década 1950 | **Cintas magnéticas:** leídas de forma secuencial y ordenadamente. |
+|-------------|-------------|
+| Década 1960 | Discos magnéticos: se podía acceder de forma directa a cualquier para de los ficheros. Con la aparición de Internet, nacen las bases de datos distribuidas, haciendo que distintos nodos puedan controlar la base de datos |
+| Década de 1970 | Nace la segunda generación de bases de datos, basadas en la lógica del predicado y la teoría de conjuntos.|
+| Década 1980 | IBM crea el SQL, lenguaje de consultas para las bases de datos relacionales. |
+| Década de 1990 | Bases de datos orientadas a objetos, basadas en la existencia de objetos persistentes. |
+
+![](http://e-ducativa.catedu.es/44700165/aula/archivos/repositorio/1000/1080/html/historia.png)
+
+**Tipos de base de datos**
+
+| Base de datos | Datos almacenados | Ubicación |
+|---------------|-------------------|-----------|
+|Sistemas de ficheros Jerarquías En red | Datos en ficheros Estructuras de datos: listas y árboles, árboles y grafos | Varios ficheros |
+| Relacionales - Orientadas a objetos - Geográficas - Deductivas - Documentales | Teoría de conjuntos y relaciones - Objetos complejos con comportamiento - Puntos, lineas y polígonos - Hechos y reglas - Documentos | Una o varias BBD |
+| Distribuidas - Multidimensionales | Multiples - Cubos| Varias BBDD en varios nodos |
+  
+
 
 #### ACTIVIDADES
 
