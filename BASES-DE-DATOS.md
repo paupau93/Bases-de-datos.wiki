@@ -20,9 +20,9 @@
 
 Las bases de datos han mejorado cambiando la forma de representar y extraer información.
 
-**Evolución de las bases de datos desde comienzo hasta la actualidad **
+_Evolución de las bases de datos desde comienzo hasta la actualidad_
 
-| Década 1950 | **Cintas magnéticas:** leídas de forma secuencial y ordenadamente. |
+| Década 1950 | Cintas magnéticas: leídas de forma secuencial y ordenadamente. |
 |-------------|-------------|
 | Década 1960 | Discos magnéticos: se podía acceder de forma directa a cualquier para de los ficheros. Con la aparición de Internet, nacen las bases de datos distribuidas, haciendo que distintos nodos puedan controlar la base de datos |
 | Década de 1970 | Nace la segunda generación de bases de datos, basadas en la lógica del predicado y la teoría de conjuntos.|
