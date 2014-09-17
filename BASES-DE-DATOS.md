@@ -29,7 +29,8 @@ _Evolución de las bases de datos desde comienzo hasta la actualidad_
 | **Década 1980** | IBM crea el SQL, lenguaje de consultas para las bases de datos relacionales. |
 | **Década de 1990** | Bases de datos orientadas a objetos, basadas en la existencia de objetos persistentes. |
 
-![](http://e-ducativa.catedu.es/44700165/aula/archivos/repositorio/1000/1080/html/historia.png)
+| Evolución | ![](http://e-ducativa.catedu.es/44700165/aula/archivos/repositorio/1000/1080/html/historia.png) |
+|-----------|-------------------------------------------------------------------------------------------------|
 
 **Tipos de base de datos**
 
