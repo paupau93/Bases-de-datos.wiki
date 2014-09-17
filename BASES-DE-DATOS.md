@@ -24,10 +24,10 @@ _Evolución de las bases de datos desde comienzo hasta la actualidad_
 
 | Década 1950 | Cintas magnéticas: leídas de forma secuencial y ordenadamente. |
 |-------------|-------------|
-| Década 1960 | Discos magnéticos: se podía acceder de forma directa a cualquier para de los ficheros. Con la aparición de Internet, nacen las bases de datos distribuidas, haciendo que distintos nodos puedan controlar la base de datos |
-| Década de 1970 | Nace la segunda generación de bases de datos, basadas en la lógica del predicado y la teoría de conjuntos.|
-| Década 1980 | IBM crea el SQL, lenguaje de consultas para las bases de datos relacionales. |
-| Década de 1990 | Bases de datos orientadas a objetos, basadas en la existencia de objetos persistentes. |
+| **Década 1960** | Discos magnéticos: se podía acceder de forma directa a cualquier para de los ficheros. Con la aparición de Internet, nacen las bases de datos distribuidas, haciendo que distintos nodos puedan controlar la base de datos |
+| **Década de 1970** | Nace la segunda generación de bases de datos, basadas en la lógica del predicado y la teoría de conjuntos.|
+| **Década 1980** | IBM crea el SQL, lenguaje de consultas para las bases de datos relacionales. |
+| **Década de 1990** | Bases de datos orientadas a objetos, basadas en la existencia de objetos persistentes. |
 
 ![](http://e-ducativa.catedu.es/44700165/aula/archivos/repositorio/1000/1080/html/historia.png)
 
