@@ -4,6 +4,47 @@
 
 ####1.2. Bases de datos
 
+#### 1.2.1 Conceptos
+
+* **Datos**: Información concreta sobre algún concepto o suceso.
+   *  **Tipo de Dato**: Naturaleza del campo. Texto, fecha, númerico, etc.
+* **Campo o columna**: Identificador para toda una familia de datos. Por ejemplo, el campo "Mail" representa los correos de las personas que hay en la tabla.
+* **Registros o filas**: Conjunto de datos referentes al mismo concepto. Nombre, NIF, teléfono, etc de un concepto.
+
+|![](http://www.ite.educacion.es/formacion/materiales/23/cd/modulo_7/imagenes/base2.gif)|
+|---------------------------------------------------------------------------------------|
+
+* **Campo clave**: Campo especial que identifica de forma única cada registro.
+* **Tabla**: Conjuntos de registros bajo un mismo nombre que representa el conjuntos de todos ellos. 
+
+|![](http://www.aulafacil.com/Access/Imagen/tablaAp.jpg)|
+|-------------------------------------------------------|
+
+* **Consulta**: Instrucción para hacer peticiones a una base de datos. Solicitudes para seleccionar todos los registros que satisfagan un conjunto de criterios.
+
+* **Índice**: Almacena los campos clave de una tabla, organizando estos para hacer mas fácil encontrar y ordenar los registros de esa tabla.
+
+|![](http://www.cid.uc.edu.ve/fponte/base73.jpg)|
+|-----------------------------------------------|
+
+* **Vista**: Transformación que se hace a una o mas tablas para obtener una nueva tabla.
+* **Informe**: Listado ordenado de los campos y registros seleccionados en un formato mas fácil de leer.
+
+|![](http://ca-bi.com/blackbox/wp-content/uploads/2012/05/visionbasedatos.jpg)|
+|-----------------------------------------------------------------------------|
+
+* **Guiones o scripts**: Conjuntos de instrucciones que al ser ejecutadas realizan operaciones avanzadas de mantenimiento de los datos almacenados en la base.
+
+|![](http://s26.a-img.com/images/shots/technote17_2.gif)|
+|-------------------------------------------------------|
+
+[Script base de datos](https://www.youtube.com/watch?v=1kLi0fDHEts)
+
+* **Procedimientos**: Tipo especial de script que está almacenado en la base de datos y forma parte de su esquema.
+
+[Procedimientos almacenados en base de datos](https://www.youtube.com/watch?v=4hRwJt8BACQ)
+
+
 #### 1.2.3. Usos de las bases de datos 
 
 * Almacenamiento de bases de datos históricos que posteriormente se pueden utilizar para estudiar el comportamiento de un conjunto de datos a través del tiempo, realizar proyecciones y tomar decisiones. 
