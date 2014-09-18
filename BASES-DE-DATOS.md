@@ -81,7 +81,25 @@ _Evolución de las bases de datos desde comienzo hasta la actualidad_
 | Relacionales - Orientadas a objetos - Geográficas - Deductivas - Documentales | Teoría de conjuntos y relaciones - Objetos complejos con comportamiento - Puntos, lineas y polígonos - Hechos y reglas - Documentos | Una o varias BBD |
 | Distribuidas - Multidimensionales | Multiples - Cubos| Varias BBDD en varios nodos |
   
+#### 1.3.3 El lenguaje SQL
 
+ Es el lenguaje estándar ANSI/ISO de definición, manipulación y control
+de bases de datos relacionales. Es un lenguaje declarativo: sólo hay que indicar
+qué se quiere hacer. En cambio, en los lenguajes procedimentales es necesario
+especificar cómo hay que hacer cualquier acción sobre la base de datos. El SQL
+es un lenguaje muy parecido al lenguaje natural; concretamente, se parece al
+inglés, y es muy expresivo. Por estas razones, y como lenguaje estándar, el SQL
+es un lenguaje con el que se puede acceder a todos los sistemas relacionales
+comerciales.
+
+* **Lenguaje DML**: Las sentencias de lenguaje de manipulación de datos (DML) son utilizadas para gestionar datos dentro de los schemas.
+* **Lenguaje DDL**: Las sentencias DDL se utilizan para crear y modificar la estructura de las tablas así como otros objetos de la base de datos.
+* **Lenguaje DCL**: Es el lenguaje de control de datos, que incluye una serie de comandos que permiten al administrador controlar el acceso a los datos contenidos en la base de datos
+
+|![](http://photos1.blogger.com/blogger/942/3048/320/SQL.jpg)|
+|------------------------------------------------------------|
+
+* **Lenguaje TCL**: Es el lenguaje de control de transiciones. Permite ejecutar los comandos de forma simultanea como un comando atómico o indivisible
 
 #### ACTIVIDADES
 
