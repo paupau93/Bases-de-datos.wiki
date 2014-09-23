@@ -117,6 +117,8 @@ comerciales.
 | CIA (Central Intelligence Agency) | Estadísticas y datos detallados de más de 250 países |
 | Biblioteca congreso USA | 5 millones de documentos digitaleS |
 
+Diferencia entre campo y registro en bases de datos 
+
 
  
  
