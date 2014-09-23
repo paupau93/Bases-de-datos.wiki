@@ -117,9 +117,13 @@ comerciales.
 | CIA (Central Intelligence Agency) | Estadísticas y datos detallados de más de 250 países |
 | Biblioteca congreso USA | 5 millones de documentos digitaleS |
 
-Diferencia entre campo y registro en bases de datos 
+**Diferencia entre campo y registro en bases de datos** 
 
+Un **campo** es una unidad sencilla de datos que es única dentro de la entrada o fila, pero la categoría de datos general es común a todas las entradas. Dicho de forma coloquial las columnas que encontramos en una base de datos.
 
+El  **registro** es una fila de una base de datos, una agrupación horizontal de datos. El contenido de estos campos es único para esa fila. Por ejemplo todos los datos de una persona que se encuentre en la tabla alumnos.
+
+El **modelo relacional** se emplea en las bases de datos para relacionar tablas. Este modelo considera la base de datos como una colección de relaciones. De manera simple, una relación representa una tabla que no es más que un conjunto de filas, cada fila es un conjunto de campos y cada campo representa un valor que interpretado describe el mundo real.
  
  
  
