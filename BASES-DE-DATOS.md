@@ -125,6 +125,8 @@ El  **registro** es una fila de una base de datos, una agrupación horizontal de
 
 El **modelo relacional** se emplea en las bases de datos para relacionar tablas. Este modelo considera la base de datos como una colección de relaciones. De manera simple, una relación representa una tabla que no es más que un conjunto de filas, cada fila es un conjunto de campos y cada campo representa un valor que interpretado describe el mundo real.
  
- 
- 
+bases de datos - relaciones y listas
+
+Hemos hecho una base de datos y ahora vamos a relacionar dos tablas. Paises y formadores el resultado será este:
+
  
