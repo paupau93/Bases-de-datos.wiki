@@ -40,6 +40,8 @@ Vamos a relacionar las tablas país y formadores para obtener este resultado:
 | ![](http://i.gyazo.com/f2fe691496e3c6b5dcad4e55fd69fac4.png) |
 |--------------------------------------------------------------|
 
+_Una vez realizado también podremos añadir formadores desde la tabla país_
+
 **Pasos**
 
 * En primer lugar debemos cerrar todas la tablas que tengamos abiertas, de forma que nos quede así:
