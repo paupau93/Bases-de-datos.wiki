@@ -1,4 +1,4 @@
-##### **Ejemplo 1**
+### **Ejemplo 1**
 
 Vamos a crear una tabla consulta en un campo, el resultado final será este:
 
@@ -28,7 +28,7 @@ Vamos a crear una tabla consulta en un campo, el resultado final será este:
 |--------------------------------------------------------------|
 
 
-##### **Ejemplo 2**
+### **Ejemplo 2**
 
 Vamos a relacionar las tablas país y formadores para obtener este resultado:
 
