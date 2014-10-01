@@ -9,6 +9,11 @@ Vamos a crear una tabla consulta en un campo, el resultado final será este:
 
 * Pondremos la tabla formadores en **vista diseño**. Seleccionamos el campo **formadores_pais_id** y en la pestaña _búsqueda_ pondremos lo siguiente:
 
+**Vista diseño**
+
+| ![](http://i.gyazo.com/0e2934bcbb966aed17c7c3cf2fcbe6f9.png) |
+|--------------------------------------------------------------|
+
 | ![](http://i.gyazo.com/94d97073949796a449cc04f753d5c5af.png) |
 |--------------------------------------------------------------|
 
