@@ -23,5 +23,6 @@ Vamos a crear una tabla consultaen un campo, el resultado final será este:
 |--------------------------------------------------------------|
 
 * Vamos a **vista hoja de datos** y en la columna **clave país** al seleccionar veremos el resultado.
+
 | ![](http://i.gyazo.com/a80770c13b4e75eac1b5e42eb440ca25.png) |
 |--------------------------------------------------------------|
