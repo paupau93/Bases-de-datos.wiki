@@ -1,3 +1,9 @@
+
+
+
+
+
+
 ### Base de datos mongo ###
 
 1. Para empezar a trabajar con las bases mongo, primero hemos de ejecutar la consola de Bitnami.
